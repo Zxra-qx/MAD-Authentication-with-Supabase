@@ -13,8 +13,8 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { Controller, useForm } from "react-hook-form";
 import { z } from "zod";
 
-import FormButton from "@/components/FormButton";
-import FormInput from "@/components/FormInput";
+import FormButton from "@/components/ui/FormButton";
+import FormInput from "@/components/ui/FormInput";
 
 const signUpFormSchema = z
   .object({
